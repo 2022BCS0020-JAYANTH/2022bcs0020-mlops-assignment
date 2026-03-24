@@ -11,6 +11,8 @@ import os
 import json
 import sys
 
+os.environ["MLFLOW_TRACKING_URI"] = "file:./mlruns"
+
 NAME = "K. Jayanth"
 ROLL = "2022BCS0020"
 
@@ -29,7 +31,7 @@ else:
 experiment_name = "2022BCS0020_experiment"
 mlflow.set_experiment(experiment_name)
 
-dataset_file = "data/WineQT_Full.csv" if args.dataset == "v2" else "data/WineQT.csv"
+dataset_file = "data/WineQT_v2.csv" if args.dataset == "v2" else "data/WineQT_v1.csv"
 if not os.path.exists(dataset_file):
     raise FileNotFoundError(f"Dataset file not found: {dataset_file}")
 df = pd.read_csv(dataset_file)
