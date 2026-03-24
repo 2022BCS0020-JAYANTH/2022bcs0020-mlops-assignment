@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = s3://2022bcs0020-mlops-bucket
+    region = us-east-1
