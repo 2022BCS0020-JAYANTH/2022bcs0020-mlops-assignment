@@ -1,0 +1,8 @@
+dvc-s3
+mlflow
+fastapi
+uvicorn
+scikit-learn
+pandas
+boto3
+joblib

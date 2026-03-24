@@ -1,0 +1,10 @@
+mlruns/
+mlflow.db
+*.db
+__pycache__/
+*.pyc
+.env
+env/
+myenv/
+models/
+outputs/
