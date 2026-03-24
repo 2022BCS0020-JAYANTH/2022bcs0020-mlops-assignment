@@ -6,6 +6,6 @@ __pycache__/
 .env
 env/
 myenv/
-!data/*.dvc
+# !data/*.dvc
 models/
 outputs/
